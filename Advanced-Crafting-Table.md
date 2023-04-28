@@ -9,4 +9,5 @@ Right clicking the crafting table will no longer open the normal crafting UI but
 ![image](https://user-images.githubusercontent.com/32846611/235224239-f5bd2270-5e57-41e7-9138-4cc29aff4082.png)
 
 The UI behaves in the same way as a normal crafting table UI, simply place all the items in the left 3x3 grid and the result will show up in the right slot.
+
 _Note: there is currently a bug where a resulting item might not show up in the right slot, if that happens, click the empty slot and the item should show up_
